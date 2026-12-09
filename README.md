@@ -35,3 +35,4 @@ O arquivo `vercel.json` já está configurado. Na Vercel, use **Add New → Proj
 
 - Todas as imagens estão em `.webp` e os caminhos são relativos, então o site funciona em qualquer subpasta.
 - Para trocar uma foto, substitua o arquivo `.webp` mantendo o mesmo nome.
+- A assinatura "Site por Brévon" fica no canto direito do rodapé das duas páginas (`brevon-logo.webp`) e leva para `https://www.instagram.com/somosbrevon/`.

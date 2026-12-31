@@ -1,0 +1,58 @@
+{
+  "_leia": "Dados da area de avaliacoes. Os comentarios abaixo foram copiados do perfil real da Otto no Google, sem alterar o texto. Sao uma foto do momento: nao se atualizam sozinhos enquanto a conexao com a API nao estiver ligada. Nunca invente avaliacoes aqui. O botao de avaliar usa, nesta ordem: linkAvaliar, depois placeId, depois linkPerfil.",
+  "linkAvaliar": "",
+  "placeId": "ChIJm0YpBQCRHJURYhCPrufSW8A",
+  "linkPerfil": "https://maps.google.com/?cid=13860904170670723170",
+  "nota": 5,
+  "total": 23,
+  "avaliacoes": [
+    {
+      "autor": "Thaís Puppe",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Excelente atendimento. Meu cachorro (com muitos traumas por ter sido resgatado da rua) passou 5 dias no hotel e foi muito bem. Se sentiu em casa. Recebi notícias dele todos os dias me fazendo ficar tranquila sabendo que estava sendo muito bem cuidado, com carinho e atenção."
+    },
+    {
+      "autor": "Victor Mirapalheta",
+      "nota": 5,
+      "quando": "novembro de 2026",
+      "texto": "Um Excelente espaço, que é muito bonito, organizado e acolhedor, até o atendimento, que é sempre excelente. Um diferencial que adoramos é o fato de os cachorros ficarem soltos, podendo interagir e aproveitar o ambiente, sem ficarem presos em gaiolas. Isso transmite muito cuidado, carinho e respeito pelos animais. É nítido o amor pelo que fazem."
+    },
+    {
+      "autor": "Guilherme Drexler",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Atendimento maravilhoso! ❤️ A Otto Life Pet é um lugar muito especial, o Alex demonstram muito amor pelos animais. E não tem como não falar da Aurora, a cachorrinha recepcionista, que deixa tudo ainda mais encantador e recebe a gente com todo o seu charme! 🐶 Um lugar de confiança, carinho e cuidado com nossos pets. Super recomendo!"
+    },
+    {
+      "autor": "Noemi Drexler",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Lugar maravilhoso! ❤️ Meu pet foi super bem cuidado e dá para perceber o carinho e a atenção em cada detalhe. O ambiente é muito agradável, a equipe é atenciosa e o resultado do banho e tosa ficou impecável! 🐶✨ Com certeza é um lugar que transmite confiança e cuidado de verdade. Recomendo muito a Otto! 🐾❤️"
+    },
+    {
+      "autor": "Rafael Fava",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Lugar lindo, aconchegante e muito bem cuidado! O atendimento é maravilhoso, o Alê é muito atencioso, querido e cuidadoso. Dá para perceber o carinho e o respeito com que tratam os pets. Um lugar que transmite confiança e faz a gente se sentir tranquilo em deixar nossos bichinhos. Super recomendo!"
+    },
+    {
+      "autor": "Clarissa Ripoll Paulo",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Qualidade excelente! muito cuidado com a minha pequena! ela amou e voltou perfeita! estava procurando a muito tempo um lugar para ela tosar, tive muito receio de não ficar como eu gostasse, e eu amei! ficou perfeito! 🩷"
+    },
+    {
+      "autor": "Carla Alves",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Excelente atendimento, meu Cachorrinho é sempre bem recebido e muito bem atendido. O proprietário é super atencioso sempre me auxilia com os cuidados com meu pet."
+    },
+    {
+      "autor": "Kathleen Tarreli Becker",
+      "nota": 5,
+      "quando": "outubro de 2026",
+      "texto": "Lugar acolhedor para os bichinhos, ótimo atendimento e cuidado, super recomendo"
+    }
+  ]
+}
